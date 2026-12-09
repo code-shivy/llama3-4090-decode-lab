@@ -1,0 +1,9 @@
+.env
+*.pem
+id_*
+personal-key*
+.venv/
+__pycache__/
+*.trace.json
+*.pt.trace.json
+traces/
